@@ -3,8 +3,9 @@
 Russian is selected with `language=ru` in `grandia3.ini`, or with **Language** in
 the F1 menu followed by a restart. Keep `lang/ru.tsv`, `ru_sys.tsv`, `ru_btl.tsv`,
 `ru_radio.tsv`, `sub_ru.tsv` and the `ru_tex` directory beside the other language
-files. The port's settings interface continues to use its existing English or
-German strings; the game text, subtitles and replacement textures use Russian.
+files. The port's settings interface uses Russian only when `language=ru`;
+German remains German for `de`, and all other languages use the English
+interface. The game text, subtitles and replacement textures also use Russian.
 
 ## Runtime encoding and glyphs
 
